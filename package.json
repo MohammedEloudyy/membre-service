@@ -1,0 +1,17 @@
+{
+  "name": "membre-service",
+  "version": "1.0.0",
+  "description": "Service de gestion des membres",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongodb": "^6.5.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
